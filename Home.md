@@ -10,14 +10,14 @@ and is the code companion for the following step-by-step Tutorial:
 [http://themvcclub.blogspot.co.il/](http://themvcclub.blogspot.co.il/)
 Some snapshots of the finished application:
 
-![Index](http://s2.subirimagenes.com/imagen/9319826repositoryindex.png)
+![Index](http://s2.subirimagenes.com/imagen/9324282index.png)
 
-![CREATE](http://s2.subirimagenes.com/imagen/9319827repositorycreate.png)
+![CREATE](http://s2.subirimagenes.com/imagen/9324286create.png)
 
 ![REPOSITORY DETAILS](http://s2.subirimagenes.com/imagen/9319829repositorydetails.png)
  
 ![REPOSITORY EDIT](http://s2.subirimagenes.com/imagen/9319830repositoryedit.png)
 
-![REPOSITORY DELETE](http://s2.subirimagenes.com/imagen/9319831repositorydelete.png)
+![REPOSITORY DELETE](http://s2.subirimagenes.com/imagen/9324287delete.png)
 
 [http://themvcclub.blogspot.co.il/](http://themvcclub.blogspot.co.il/)
