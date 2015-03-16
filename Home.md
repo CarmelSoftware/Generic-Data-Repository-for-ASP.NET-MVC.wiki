@@ -14,9 +14,9 @@ Some snapshots of the finished application:
 
 ![CREATE](http://s2.subirimagenes.com/imagen/9324286create.png)
 
-![REPOSITORY DETAILS](http://s2.subirimagenes.com/imagen/9319829repositorydetails.png)
+![REPOSITORY DETAILS](http://s2.subirimagenes.com/imagen/9324288details.png)
  
-![REPOSITORY EDIT](http://s2.subirimagenes.com/imagen/9319830repositoryedit.png)
+![REPOSITORY EDIT](http://s2.subirimagenes.com/imagen/9324289edit.png)
 
 ![REPOSITORY DELETE](http://s2.subirimagenes.com/imagen/9324287delete.png)
 
