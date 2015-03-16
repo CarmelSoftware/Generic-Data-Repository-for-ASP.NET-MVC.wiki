@@ -4,9 +4,9 @@ Welcome to the Generic Data Repository for ASP.NET MVC wiki!
 
 In this repository we hold the C# code to create a Generic Data Repository in ASP.NET MVC 4,
 and is the code companion for the following step-by-step Tutorial:
-[http://themvcclub.blogspot.co.il/2013/12/how-to-create-data-repository-with-caching-ASPNET-MVC.html](http://themvcclub.blogspot.co.il/2013/12/how-to-create-data-repository-with-caching-ASPNET-MVC.html)
+[http://themvcclub.blogspot.com/2014/06/generic-data-Repository-ASP.NET-MVC.html](http://themvcclub.blogspot.com/2014/06/generic-data-Repository-ASP.NET-MVC.html)
 
- This Data Repository implements the Repository Pattern , and cache in memory and persist in the database the application data. The Repository will fetch the data from database ONLY IF IT'S NOT AVAILABLE IN MEMORY. The UI design is Bootstrap:
+ This Generic Data Repository implements the Repository Pattern , and persist in the database the application data. This Repository is Generic since it supports ALL model entities in our application . All Repository C# code will work for every Entity at the data Model . This way we apply the D.R.Y. ("Don't Repeat Yourself")  software paradigm , avoiding the W.E.T.("Write everything twice") approach to code .
 [http://themvcclub.blogspot.co.il/](http://themvcclub.blogspot.co.il/)
 Some snapshots of the finished application:
 
